@@ -1,0 +1,9 @@
+[project]
+name = "mcp-server-weather-vs-code-client"
+version = "0.1.0"
+description = "Basic implementation of MCP Server using `python`, `uv` and `mcp` python package to get weather information from `https://api.weather.gov` with a `Visual Studio Code` client integration."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.13.1",
+]

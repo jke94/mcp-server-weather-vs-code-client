@@ -1,0 +1,15 @@
+{
+    "servers": {
+        "weather-mcp-server": {
+            "type": "stdio",
+            "command": "uv",
+            "args": [
+                "--directory",
+                "src",
+                "run",
+                "weather.py"
+            ]
+        }
+    },
+    "inputs": []
+}
